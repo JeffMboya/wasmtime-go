@@ -18,6 +18,7 @@ import (
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/include/wasmtime/component/types"
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/include/wasmtime/types"
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/linux-aarch64"
+	_ "github.com/bytecodealliance/wasmtime-go/v44/build/linux-riscv64"
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/linux-x86_64"
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/macos-aarch64"
 	_ "github.com/bytecodealliance/wasmtime-go/v44/build/macos-x86_64"
